@@ -24,22 +24,23 @@
   <main class="section">
     <div class="container prose">
       <h1>Privacy Policy — Shorts Blocker: Reels &amp; Feed</h1>
-      <p><strong>Effective Date:</strong> December 1, 2026</p>
+      <p><strong>Effective Date:</strong> December 1, 2026 (v1.1.0)</p>
 
       <h2>Summary: Data Not Collected</h2>
       <p><strong>Shorts Blocker: Reels &amp; Feed</strong> does not collect, store on remote servers, transmit, sell, rent, or share any personal data, browsing history, search queries, watched videos, or usage analytics. Every feature operates <strong>100% locally on your Apple device</strong>.</p>
 
       <h2>What Remains Strictly On Your Device</h2>
       <ul>
-        <li><strong>Platform Toggles &amp; Focus Schedules:</strong> Saved exclusively inside Safari's local extension storage (<code>browser.storage.local</code>) and your device's local app preferences (<code>UserDefaults</code>).</li>
-        <li><strong>Keyword Filters &amp; Local Counters:</strong> Your blocked keywords, daily blocked counts, detox streaks, and Focus Timer history stay strictly on-device and can be cleared at any time.</li>
+        <li><strong>Platform Toggles, Strict Lock &amp; Focus Schedules:</strong> Saved exclusively inside Safari's local extension storage (<code>browser.storage.local</code>) and your device's local app preferences (<code>UserDefaults</code>).</li>
+        <li><strong>Keyword Filters, YouTube Channel Allowlist &amp; Counters:</strong> Your blocked keywords, allowlisted educational channels, daily blocked counts, detox streaks, and Focus Timer history stay strictly on-device and can be cleared at any time.</li>
+        <li><strong>On-Device Safari-to-App Sync:</strong> When you tap <em>Sync &amp; Open Focus Dashboard</em> in Safari, the extension passes only your local blocked count and estimated reclaimed minutes directly to the containing Shorts Blocker app on the same device using Apple's local native extension bridge (<code>shortsblocker://sync</code>). Zero data ever leaves your device.</li>
         <li><strong>Portable JSON Presets:</strong> Optional JSON rule presets are created locally on your device only when you explicitly tap Export JSON Preset.</li>
       </ul>
 
       <h2>How Safari Permissions Are Used</h2>
       <ul>
         <li><strong>Scoped Site Access:</strong> Host permissions are limited strictly to supported platforms (<code>youtube.com</code>, <code>instagram.com</code>, <code>facebook.com</code>, <code>x.com</code>, <code>twitter.com</code>, <code>reddit.com</code>, and <code>tiktok.com</code>) solely to hide short-form video shelves, feeds, and matching keywords locally inside your browser.</li>
-        <li><strong>Storage &amp; Alarms:</strong> Used locally to remember your toggles and automatically re-enable your Focus Shield when a 5-minute Break Pass or scheduled focus block begins.</li>
+        <li><strong>Storage, Alarms &amp; Native Messaging:</strong> Used locally to remember your toggles, automatically re-enable your Focus Shield after a 5-minute Break Pass or scheduled block, and open the companion Time Saved dashboard on the same device.</li>
       </ul>
 
       <h2>Third-Party Services &amp; Tracking</h2>
