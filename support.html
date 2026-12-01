@@ -1,83 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Shorts Blocker: Reels &amp; Feed for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Shorts Blocker: Reels &amp; Feed</title>
+  <meta name="description" content="Setup guide, keyboard shortcuts, Pomodoro mode, and customer support for Shorts Blocker: Reels &amp; Feed for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/shorts-blocker-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Shorts Blocker icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="Shorts Blocker icon" />
         <span>Shorts Blocker</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html#focus-tool">Time-Saved Calculator</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Shorts Blocker: Reels &amp; Feed — Support &amp; Setup</h1>
+  <main class="prose" id="install">
+    <div class="prose-card">
+      <h1>Support &amp; Safari Quick Setup</h1>
       <p>Follow the quick steps below to enable <strong>Shorts Blocker: Reels &amp; Feed (v1.2.0)</strong> in Safari on Mac, iPhone, or iPad, or open a support ticket directly with our team.</p>
 
-      <h2>Enable in Safari on Mac</h2>
+      <div class="row-divider"></div>
+
+      <h2>Enable in Safari on Mac (macOS)</h2>
       <ol>
-        <li>Open the <strong>Shorts Blocker</strong> app from Applications and go to the <strong>Safari Setup</strong> tab.</li>
+        <li>Open the <strong>Shorts Blocker</strong> app from your Applications folder and select the <strong>Safari Setup</strong> tab.</li>
         <li>Click <strong>Open Safari Extension Settings</strong> and check the box next to <strong>Shorts Blocker: Reels &amp; Feed</strong>.</li>
-        <li>Allow website access for YouTube, Instagram, Facebook, X, Reddit, and TikTok so Shorts and Reels collapse instantaneously before rendering.</li>
+        <li>Allow website access for YouTube, Instagram, Facebook, X, Reddit, and TikTok so Shorts and Reels collapse at <code>document_start</code> before rendering.</li>
       </ol>
 
-      <h2>Enable in Safari on iPhone &amp; iPad</h2>
+      <h2>Enable in Safari on iPhone &amp; iPad (iOS / iPadOS)</h2>
       <ol>
         <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
         <li>Tap <strong>Shorts Blocker: Reels &amp; Feed</strong> and turn <strong>Allow Extension</strong> ON.</li>
         <li>Under Permissions, choose <strong>Allow</strong> for the supported video and social sites you want protected (including <code>m.youtube.com</code>, mobile Instagram, and <code>m.facebook.com</code>).</li>
-        <li>In Safari, tap the Extensions icon in the address bar anytime to toggle platforms, enable Strict 10s Focus Lock, hide YouTube Comments or Playables, allowlist educational YouTube channels, or tap <strong>Sync &amp; Open Focus Dashboard</strong>.</li>
+        <li>In Safari, tap the Extensions icon in the address bar anytime to switch between the <strong>Shield</strong>, <strong>Focus</strong>, and <strong>Stats</strong> tabs or tap the Companion App button.</li>
       </ol>
 
-      <h2>Frequently Asked Questions</h2>
-      <h3>How do Keyboard Shortcuts &amp; Right-Click Context Menus work?</h3>
-      <p>In Safari on Mac, press <code>Option+Shift+B</code> to toggle Focus Shield on or off, or <code>Option+Shift+P</code> to start or resume a 5-minute Break Pass. You can also highlight any distracting topic or channel name on a page, right-click, and choose <strong>Block Selected Text / Keyword in Shorts Blocker</strong>.</p>
+      <div class="row-divider"></div>
 
-      <h3>How does Pomodoro Auto-Reward Break Mode work?</h3>
-      <p>Enable <strong>Pomodoro Auto-Reward</strong> in the Safari popup or the companion app's <strong>Focus Schedule</strong> tab to run an automatic <code>25m Focus → 5m Calm Break</code> cycle without manual timers.</p>
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do Safari Keyboard Shortcuts &amp; Right-Click Context Menus work?</h3>
+      <p>In Safari on Mac, press <code>Alt+Shift+B</code> (<code>Option+Shift+B</code>) to toggle Focus Shield on or off, or <code>Alt+Shift+P</code> (<code>Option+Shift+P</code>) to trigger a 5-minute Break Pass. You can also highlight any distracting topic or channel name on a page, right-click, and choose <strong>Block Selected Text / Keyword in Shorts Blocker</strong>.</p>
+
+      <h3>How does Pomodoro Deep Work &amp; Auto-Reward work?</h3>
+      <p>Open the <strong>Focus</strong> tab in the Safari popup (or the Companion App's <strong>Focus Schedule</strong> tab) and tap <strong>Start Focus 25m</strong> or enable <strong>Pomodoro Auto-Reward</strong> to run an automatic <code>25m Focus → 5m Calm Break</code> cycle.</p>
 
       <h3>How does YouTube /shorts/ Redirect work on Desktop &amp; Mobile?</h3>
-      <p>Whenever you open or tap any <code>www.youtube.com/shorts/&lt;id&gt;</code> or <code>m.youtube.com/shorts/&lt;id&gt;</code> link in Safari, Shorts Blocker instantly rewrites the URL to the standard <code>/watch?v=&lt;id&gt;</code> player so you get full playback scrubbing without endless vertical swipe loops.</p>
+      <p>Whenever you open or tap any <code>www.youtube.com/shorts/&lt;id&gt;</code> or <code>m.youtube.com/shorts/&lt;id&gt;</code> link in Safari, Shorts Blocker rewrites the URL straight to the standard <code>/watch?v=&lt;id&gt;</code> player with full playback controls.</p>
 
       <h3>How do Comments &amp; Live Chat, Playables, Calm Focus Card &amp; YT Allowlist work?</h3>
-      <p>Use the chips under YouTube Shorts in the Safari popup to hide <strong>Comments &amp; Chat</strong> and the <strong>Playables</strong> arcade drawer. <strong>Calm Focus Card</strong> replaces hidden algorithmic feeds with an Apple-glass reclaimed-time card, while <strong>YT Allowlist</strong> keeps trusted educational channels visible even when Home Feed or Sidebar Recommendations are hidden.</p>
-
-      <h3>How does Sync &amp; Open Focus Dashboard work?</h3>
-      <p>Tapping <strong>Sync &amp; Open Focus Dashboard</strong> in the Safari extension popup hands today's local blocked count and reclaimed minutes straight into the native Shorts Blocker <strong>Time Saved</strong> dashboard on your device — completely offline with zero cloud accounts.</p>
+      <p>Use the chips under YouTube Shorts in the <strong>Shield</strong> tab to hide <strong>Comments &amp; Chat</strong> and the <strong>Playables</strong> drawer. <strong>Calm Focus Card</strong> replaces hidden feeds with an Apple-glass reclaimed-time card, while <strong>YT Allowlist</strong> in the <strong>Stats</strong> tab keeps trusted educational channels visible.</p>
 
       <h3>Can I back up my schedules and keywords across my Mac, iPhone, and iPad?</h3>
-      <p>Yes! Open the <strong>Time Saved</strong> tab inside the companion app and use <strong>Export JSON Preset</strong> / <strong>Import JSON</strong> via AirDrop or Files.</p>
+      <p>Yes. Open the <strong>Time Saved</strong> tab inside the native Companion App and use <strong>Export JSON Preset</strong> / <strong>Import JSON</strong> via AirDrop or Files — with zero cloud accounts.</p>
 
       <h3>Does Shorts Blocker require recurring fees?</h3>
-      <p>No. Shorts Blocker: Reels &amp; Feed is a simple one-time universal purchase ($2.99) covering Mac, iPhone, and iPad with every feature unlocked immediately.</p>
+      <p>No. Shorts Blocker: Reels &amp; Feed is a single one-time Universal Purchase ($2.99) covering Mac, iPhone, and iPad with every feature unlocked immediately.</p>
+
+      <div class="row-divider"></div>
 
       <h2>Contact Support</h2>
-      <p>Report a site layout update, request a feature, or ask a question via our support tracker:<br>
-      <a class="btn btn-primary" style="margin-top:12px;" href="https://github.com/geometry-dash-4all/shorts-blocker-site/issues/new" target="_blank" rel="noopener">Open a Support Ticket on GitHub</a></p>
+      <p>Report a site layout update, request a feature, or ask a question via our support tracker:</p>
+      <p><a class="btn primary sm" href="https://github.com/geometry-dash-4all/shorts-blocker-site/issues/new" target="_blank" rel="noopener">Open a Support Ticket on GitHub</a></p>
       <p>We review every ticket and ship rapid selector updates whenever social platforms adjust their markup.</p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Shorts Blocker: Reels &amp; Feed for Safari</span>
-      <div class="footer-links">
+  <div class="wrap">
+    <footer class="site">
+      <div>
         <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Shorts Blocker: Reels &amp; Feed for Safari.</div>
+    </footer>
+  </div>
 </body>
 </html>

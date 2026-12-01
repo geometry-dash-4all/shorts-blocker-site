@@ -1,86 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shorts Blocker: Reels &amp; Feed for Safari — Reclaim Your Focus</title>
-  <meta name="description" content="Block YouTube Shorts, Comments, Playables, Instagram Reels, Facebook Reels, X Trends, Reddit Popular, and TikTok feeds inside Safari on Mac, iPhone, and iPad. 100% on-device with zero tracking.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shorts Blocker: Reels &amp; Feed for Safari — Block YouTube Shorts &amp; Reclaim Focus</title>
+  <meta name="description" content="Block YouTube Shorts, Comments, Playables, Instagram Reels, Facebook Reels, TikTok, X Trends, and Reddit Popular inside Safari on Mac, iPhone, and iPad — 100% on-device." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/shorts-blocker-site/" />
+  <meta property="og:title" content="Shorts Blocker: Reels &amp; Feed for Safari" />
+  <meta property="og:description" content="Hide YouTube Shorts, Reels, Comments, Playables &amp; distracting feeds inside Safari on Mac, iPhone, and iPad — 100% on-device with Pomodoro Auto-Reward and Strict 10s Focus Lock." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/shorts-blocker-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/shorts-blocker-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shorts Blocker: Reels &amp; Feed for Safari" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/shorts-blocker-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Shorts Blocker: Reels & Feed",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "ProductivityApplication",
+    "softwareVersion": "1.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/shorts-blocker-site/",
+    "image": "https://geometry-dash-4all.github.io/shorts-blocker-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native SwiftUI Companion App for Mac, iPhone, and iPad that hides YouTube Shorts, Reels, comments, Playables, and distracting feeds."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Shorts Blocker track my browsing history?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Shorts Blocker operates 100% locally on your Mac, iPhone, or iPad. All platform toggles, schedules, Pomodoro timers, keyword filters, and YouTube channel allowlists never leave your Apple device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which websites and Safari features are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shorts Blocker protects YouTube (desktop & m.youtube.com, including /shorts/ to /watch redirect, Comments, and Playables), Instagram Reels & Explore, Facebook Reels & Watch, TikTok feeds, X Trends & For You, and Reddit Popular & Promoted."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a monthly subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. Shorts Blocker is a single one-time Universal Purchase ($2.99) covering Mac, iPhone, and iPad — with both the Safari Extension and native SwiftUI Companion App included."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Shorts Blocker icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="Shorts Blocker icon" />
         <span>Shorts Blocker</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#privacy">Privacy</a>
+        <a href="#features">Features</a>
+        <a href="#focus-tool">Time-Saved Calculator</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="badge">v1.2.0 • Universal Safari Extension for Mac, iPhone &amp; iPad</span>
-        <h1>Block YouTube Shorts, Reels &amp; distracting feeds inside Safari.</h1>
-        <p class="lead"><strong>Shorts Blocker: Reels &amp; Feed</strong> hides short-form video shelves, mobile Shorts pivot tabs, comments, live chat, Playables drawers, and trigger topics at <code>document_start</code> with zero flash — now in <strong>8 languages</strong> with <strong>Safari keyboard shortcuts</strong>, <strong>context menu keyword blocking</strong>, <strong>Pomodoro Auto-Reward cycles</strong>, and live Safari-to-App dashboard sync. <strong>100% on-device</strong>, one-time universal purchase.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="support.html">Safari Setup Guide</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+      <div class="pill">v1.2.0 • Safari Web Extension • Mac, iPhone &amp; iPad</div>
+      <h1>Block YouTube Shorts &amp; Reels Inside Safari</h1>
+      <p class="lead">
+        Shorts Blocker hides short-form video shelves, mobile Shorts pivot tabs, Comments &amp; Live Chat, Playables drawers, Instagram &amp; Facebook Reels, TikTok, X Trends, and Reddit Popular at <code>document_start</code> — 100% on-device with zero accounts and zero tracking.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Get Shorts Blocker for Safari</a>
+        <a class="btn secondary" href="#focus-tool">Try Time-Saved Calculator</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Lifetime Purchase</span>
+        <span>✓ 8 Languages &amp; Keyboard Shortcuts</span>
+      </div>
+    </section>
+
+    <!-- Real App & Extension Screenshots Showcase -->
+    <section class="showcase-grid">
+      <figure class="card showcase-card">
+        <img src="assets/preview-1.jpg" alt="Shorts Blocker Safari Extension Shield Tab on Mac" loading="lazy" />
+        <figcaption>Safari Extension: 3-Tab Shield, Redirect /shorts/ &amp; YouTube Controls</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-2.jpg" alt="Shorts Blocker Focus Tab with Pomodoro 25m Timer and Strict 10s Lock" loading="lazy" />
+        <figcaption>Focus Tab: Pomodoro 25m → 5m Auto-Reward, Strict 10s Lock &amp; Shortcuts</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-3.jpg" alt="Shorts Blocker Native Universal Companion App on iPad and iPhone" loading="lazy" />
+        <figcaption>Native Companion App Included for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Six Focus Superpowers Built for Safari</h2>
+      <p>Intentional browsing tools built natively for macOS, iOS, and iPadOS — running privately on your device.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>YouTube Shorts &amp; /shorts/ Redirect</h3>
+        <p>Collapse Shorts shelves and mobile <code>m.youtube.com</code> pivot tabs at <code>document_start</code>, rewrite <code>/shorts/&lt;id&gt;</code> straight to <code>/watch?v=&lt;id&gt;</code>, and keep allowlisted channels visible.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">💬</div>
+        <h3>Comments, Live Chat &amp; Playables</h3>
+        <p>Use one-tap chips in the Shield tab to hide distracting YouTube comment threads, live chat boxes, End Cards, Home Feed, Sidebar recommendations, and Playables arcade drawers.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📱</div>
+        <h3>Instagram, Facebook, TikTok &amp; Reddit</h3>
+        <p>Silence Instagram Reels &amp; Explore, Facebook Reels &amp; Watch, TikTok endless feeds, X Trends &amp; For You tabs, and Reddit Popular/Promoted posts while preserving DMs and friends.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⏱️</div>
+        <h3>Pomodoro 25m → 5m &amp; Strict 10s Lock</h3>
+        <p>Run automatic <code>25m Focus → 5m Calm Break</code> deep-work sprints, enforce a 10-second mindful pause before unlocking, and replace hidden feeds with Apple-glass Calm Focus Cards.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⌨️</div>
+        <h3>8-Language UI, Shortcuts &amp; Context Menu</h3>
+        <p>Full localization in 8 languages, Safari keyboard commands (<code>Alt+Shift+B</code> Shield, <code>Alt+Shift+P</code> 5m Break), and Mac right-click keyword blocking on any highlighted phrase.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔒</div>
+        <h3>Private &amp; Lifetime Access</h3>
+        <p>Zero cloud servers, zero accounts, zero subscriptions ($2.99 one-time). Includes both the Safari Web Extension and native SwiftUI Companion App with JSON preset backup.</p>
+      </article>
+    </section>
+
+    <!-- Interactive Daily Feed-Scroll Time-Saved & Focus Calculator -->
+    <section id="focus-tool" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Daily Feed-Scroll Time-Saved &amp; Focus Calculator</h2>
+          <p style="margin:0;color:var(--muted);">Estimate how many hours and 25-minute Pomodoro sprints you reclaim by blocking Shorts &amp; Reels in Safari.</p>
+        </div>
+        <a class="btn secondary sm" href="support.html#install">Enable in Safari →</a>
+      </div>
+      <div class="tool-grid">
+        <div class="tool-field">
+          <label for="calcSessions">Daily Scroll Traps / Day</label>
+          <input id="calcSessions" type="number" min="1" max="50" value="6" />
+        </div>
+        <div class="tool-field">
+          <label for="calcMinutes">Avg. Minutes Per Session</label>
+          <input id="calcMinutes" type="number" min="1" max="180" value="14" />
+        </div>
+        <div class="tool-field">
+          <label for="calcCoverage">Shield Blocking Coverage</label>
+          <select id="calcCoverage">
+            <option value="90" selected>90% (Shorts + Reels + Auto-Redirect)</option>
+            <option value="75">75% (Shorts &amp; Reels Only)</option>
+            <option value="100">100% (Strict Lock + Home Feed Hidden)</option>
+          </select>
+        </div>
+        <div class="tool-field">
+          <label for="calcSprints">Target 25m Focus Sprints / Day</label>
+          <input id="calcSprints" type="number" min="1" max="16" value="3" />
         </div>
       </div>
+      <div class="tool-out" id="calcResult">Calculating reclaimed focus time…</div>
     </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <h2>Built for calm, intentional browsing on Mac, iPhone &amp; iPad</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Desktop &amp; Mobile YouTube</h3>
-            <p>Collapse Shorts shelves, mobile <code>m.youtube.com</code> Shorts pivot tabs, Comments &amp; Live Chat, Playables drawers, End Cards, and Home/Sidebar feeds. Automatically redirect <code>/shorts/</code> into the standard video player and allowlist favorite educational channels.</p>
-          </article>
-          <article class="card">
-            <h3>8-Language UI, Shortcuts &amp; Context Menu</h3>
-            <p>Full Safari popup localization in 8 languages, keyboard commands (<code>⌥⇧B</code> to toggle shield, <code>⌥⇧P</code> for a 5m break), and right-click text blocking on Mac Safari.</p>
-          </article>
-          <article class="card">
-            <h3>Pomodoro Auto-Reward &amp; Strict 10s Lock</h3>
-            <p>Enable optional <code>25m Focus → 5m Calm Break</code> auto-reward cycles, prevent impulsive disabling with a 10-second mindful unlock delay, and replace hidden feeds with Apple-glass Calm Focus Cards.</p>
-          </article>
-          <article class="card">
-            <h3>Instagram, Facebook, X, Reddit &amp; TikTok</h3>
-            <p>Hide Instagram Reels, Explore &amp; Suggested posts, Facebook Reels &amp; Watch, X Trends, Reddit Popular, and TikTok feeds — plus Unicode keyword filters and live native SwiftUI dashboard sync.</p>
-          </article>
-        </div>
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Does Shorts Blocker track my browsing history?</h3>
+        <p>No. Shorts Blocker operates 100% locally on your Mac, iPhone, or iPad. It requests scoped permissions only for supported social/video hosts and never sends URLs or counts to any server.</p>
+      </div>
+      <div class="card">
+        <h3>Can I keep educational YouTube channels visible?</h3>
+        <p>Yes. Add trusted creators (like <code>3Blue1Brown</code> or <code>@MITOpenCourseWare</code>) to your <strong>YT Allowlist</strong> inside the Stats tab so they remain visible even when Home Feed or Sidebar are filtered.</p>
+      </div>
+      <div class="card">
+        <h3>Is there a monthly subscription?</h3>
+        <p>Never. Shorts Blocker: Reels &amp; Feed is a single one-time Universal Purchase ($2.99) covering macOS, iOS, and iPadOS — with both the Safari Extension and native Companion App included.</p>
       </div>
     </section>
 
-    <section id="privacy" class="section alt">
-      <div class="container">
-        <h2>100% On-Device Privacy — Data Not Collected</h2>
-        <p class="sub">Zero cloud servers. Zero accounts. Zero analytics. Zero tracking.</p>
-        <ul class="checklist">
-          <li><strong>Strictly Local Rules &amp; Sync:</strong> All platform switches, focus schedules, Pomodoro timers, keyword filters, YouTube allowlisted channels, and live Safari-to-App dashboard syncs happen exclusively on your Apple device.</li>
-          <li><strong>Scoped Host Permissions:</strong> Shorts Blocker runs exclusively on supported video and social websites (YouTube, Instagram, Facebook, X, Reddit, and TikTok) — never on banking, shopping, or unrelated sites.</li>
-          <li><strong>One-Time Universal Purchase ($2.99):</strong> Pay once for Mac, iPhone, and iPad with zero recurring fees or third-party ad networks.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Shorts Blocker: Reels &amp; Feed for Safari (v1.2.0)</span>
-      <div class="footer-links">
+    <footer class="site">
+      <div>
+        <a href="index.html">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Shorts Blocker: Reels &amp; Feed for Safari (v1.2.0). All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    function calcTimeSaved() {
+      const sessions = Math.max(0, Math.min(100, parseFloat(document.getElementById('calcSessions').value) || 0));
+      const minsPerSession = Math.max(0, Math.min(360, parseFloat(document.getElementById('calcMinutes').value) || 0));
+      const coverage = Math.max(10, Math.min(100, parseFloat(document.getElementById('calcCoverage').value) || 90));
+      const targetSprints = Math.max(1, Math.min(20, parseFloat(document.getElementById('calcSprints').value) || 3));
+      const out = document.getElementById('calcResult');
+
+      if (sessions <= 0 || minsPerSession <= 0) {
+        out.textContent = 'Enter positive daily sessions and minutes per session to estimate reclaimed focus time.';
+        return;
+      }
+
+      const rawDailyMins = sessions * minsPerSession;
+      const savedDailyMins = Math.round(rawDailyMins * (coverage / 100));
+      const weeklyHours = (savedDailyMins * 7 / 60).toFixed(1);
+      const yearlyHours = Math.round((savedDailyMins * 365) / 60);
+      const workDays = (yearlyHours / 8).toFixed(1);
+      const pomodoroSprintsGained = (savedDailyMins / 25).toFixed(1);
+      const targetCoveredPct = Math.min(100, Math.round((savedDailyMins / (targetSprints * 25)) * 100));
+
+      out.innerHTML =
+        `<strong>Daily Reclaimed Time:</strong> <span class="tone-accent">${savedDailyMins} min/day</span> &nbsp;•&nbsp; ` +
+        `<strong>Weekly:</strong> ${weeklyHours} hrs &nbsp;•&nbsp; ` +
+        `<strong>Yearly:</strong> ${yearlyHours} hrs (${workDays} full workdays)<br/>` +
+        `<span class="tone-good">★ Reclaims ${pomodoroSprintsGained} × 25-minute Pomodoro sprints every day</span> ` +
+        `(${targetCoveredPct}% of your ${targetSprints}-sprint daily deep-work goal).`;
+    }
+
+    ['calcSessions', 'calcMinutes', 'calcCoverage', 'calcSprints'].forEach((id) => {
+      const el = document.getElementById(id);
+      el.addEventListener('input', calcTimeSaved);
+      el.addEventListener('change', calcTimeSaved);
+    });
+    calcTimeSaved();
+  </script>
 </body>
 </html>
